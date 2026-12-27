@@ -12,6 +12,9 @@ A Python-based project that converts a video into an ASCII-style visual represen
 
 # Technologies Used
 Python 3.12
+
 OpenCV
+
 NumPy
+
 Pygame
